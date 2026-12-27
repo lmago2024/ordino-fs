@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+.ordino/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
